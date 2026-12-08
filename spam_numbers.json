@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-07",
   "numbers": [
     {
       "number": "+12025550143",
@@ -5179,6 +5179,131 @@
     },
     {
       "number": "31610642493",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "37834377840",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "3141052292",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "3237599378",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "3009190368",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "38581484046",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "03573211656051",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "03573191509134",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "3106738319",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "3204878905",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "323199064424",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "3105872385",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "3139236986",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "3009197740",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "3236435375",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "3112099204",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "3113817805",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "311119568252",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "03573264657197",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "3179622993",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "38426022957",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "3174399204",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "3028550651",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "573261029180",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "3156827852",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "3232031325",
       "reports": 1,
       "tag": "spam"
     }
