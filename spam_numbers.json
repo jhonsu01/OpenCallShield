@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-10",
   "numbers": [
     {
       "number": "+12025550143",
@@ -5304,6 +5304,46 @@
     },
     {
       "number": "3232031325",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "03573190370289",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "03268045581",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "3210213724",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "03277948674",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "34911223984",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "03573198462410",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "3177480419",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "3145907828",
       "reports": 1,
       "tag": "spam"
     }
