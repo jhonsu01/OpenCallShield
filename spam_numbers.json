@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-19",
   "numbers": [
     {
       "number": "+12025550143",
@@ -5394,6 +5394,41 @@
     },
     {
       "number": "3009214412",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "3009234855",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "3009234030",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "3009216267",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "3009214389",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "03573398964000",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "3009233953",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "38502926202",
       "reports": 1,
       "tag": "spam"
     }
