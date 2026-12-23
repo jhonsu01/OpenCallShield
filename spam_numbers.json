@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-23",
   "numbers": [
     {
       "number": "+12025550143",
@@ -5434,6 +5434,116 @@
     },
     {
       "number": "3143302202",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "+442086383003",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "+33768750472",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "+442080979351",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "+442080979326",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "+442080979398",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "+33637490592",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "+33628675633",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "+33649473521",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "+442086383006",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "+442086383074",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "+351917513430",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "+33759522730",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "+436889036754",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "+33781948589",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "+33627165588",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "+33640302657",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "+442086381295",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "+33622253888",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "3102863911",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "3212243968",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "573287393271",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "573296685716",
       "reports": 1,
       "tag": "spam"
     }
