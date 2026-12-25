@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-25",
   "numbers": [
     {
       "number": "+12025550143",
@@ -5544,6 +5544,16 @@
     },
     {
       "number": "573296685716",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "+351925568930",
+      "reports": 1,
+      "tag": "spam"
+    },
+    {
+      "number": "+33610686732",
       "reports": 1,
       "tag": "spam"
     }
